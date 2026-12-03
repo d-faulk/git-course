@@ -3,7 +3,7 @@ process the data
 
 adding new features for banking transactions..
 
-create an avatar for user
+
 
 login and logout
 
